@@ -1,4 +1,4 @@
-# [[Game theory])]
+# [[Game theory]]
 # Системный анализ
 # Экономика
 # DlSchool
