@@ -4,3 +4,15 @@
 # [[DLSchool]]
 # [[Теория вероятностей]]
 # [[Исследование операций]]
+# [[Комбинаторика]]
+# [[Матун]]
+# [[Разное]]
+
+# Разное
+
+[free-books от НМУ](https://www.mccme.ru/free-books/)
+
+[ВШЭ](http://wiki.cs.hse.ru) [Архив ВШЭ](http://math-hse.info/a/)
+
+https://web.stanford.edu/~hastie/ElemStatLearn/printings/ESLII_print12.pdf
+
