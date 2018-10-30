@@ -10,6 +10,8 @@
 
 # Разное
 
+http://www.problems.ru/
+
 [free-books от НМУ](https://www.mccme.ru/free-books/)
 
 [ВШЭ](http://wiki.cs.hse.ru) [Архив ВШЭ](http://math-hse.info/a/)
