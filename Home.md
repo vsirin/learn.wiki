@@ -1,14 +1,16 @@
-# [[Теория игр]]
-# [[Системный анализ]]
-# [[Экономика]]
-# [DLSchool](https://github.com/vsirin/dlschool)
-# [[Теория вероятностей]]
-# [[Исследование операций]]
-# [[Комбинаторика]]
-# [[Матун]]
-# [[Разное]]
+## [[Оптимизация]]
+## [[Теория игр]]
+## [[Системный анализ]]
+## [[Экономика]]
+## [DLSchool](https://github.com/vsirin/dlschool)
+## [[Теория вероятностей]]
+## [[Исследование операций]]
+## [[Комбинаторика]]
+## [[Матун]]
+## [[Разное]]
 
-# Разное
+
+## Разное
 
 http://www.problems.ru/
 
@@ -17,4 +19,5 @@ http://www.problems.ru/
 [ВШЭ](http://wiki.cs.hse.ru) [Архив ВШЭ](http://math-hse.info/a/)
 
 https://web.stanford.edu/~hastie/ElemStatLearn/printings/ESLII_print12.pdf
+
 
