@@ -21,4 +21,6 @@ http://www.problems.ru/
 
 https://web.stanford.edu/~hastie/ElemStatLearn/printings/ESLII_print12.pdf
 
+[Демешев Б.Б (ВШЭ) эконометрика, теория вероятностей, R]((https://github.com/bdemeshev/))
+
 
