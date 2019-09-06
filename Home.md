@@ -16,7 +16,8 @@
 ### [[R]]
 ### [[Awesome GH]]
 ### [[Crypto]]
-### [[Cryptography]]
+### [[Cryptography&Privacy]]
+### [[Физика]]
 
 ### Разное
 
