@@ -12,7 +12,7 @@
 ## [[Разное]]
 ## [[Mathematical software and languages]]
 ## [[Lisp]]
-
+## [[R]]
 
 ## Разное
 
