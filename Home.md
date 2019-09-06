@@ -13,6 +13,7 @@
 ## [[Mathematical software and languages]]
 ## [[Lisp]]
 ## [[R]]
+## [[Awesome GH]]
 
 ## Разное
 
