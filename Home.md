@@ -12,6 +12,7 @@
 ### [[Разное]]
 ### [[Mathematical software and languages]]
 ### [[Lisp]]
+### [[Haskell]]
 ### [[R]]
 ### [[Awesome GH]]
 ### [[Crypto]]
