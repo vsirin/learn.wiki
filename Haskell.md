@@ -1,3 +1,5 @@
 [Real World Haskell](http://book.realworldhaskell.org/read/)
 
 https://jaspervdj.be/hakyll/
+
+http://lisp-univ-etc.blogspot.com/?m=1
