@@ -11,6 +11,7 @@
 ## [[Функан]]
 ## [[Разное]]
 ## [[Mathematical software and languages]]
+## [[Lisp]]
 
 
 ## Разное
