@@ -33,4 +33,6 @@ https://web.stanford.edu/~hastie/ElemStatLearn/printings/ESLII_print12.pdf
 
 [Демешев Б.Б (ВШЭ) эконометрика, теория вероятностей, R]((https://github.com/bdemeshev/))
 
+[Мфк МГУ](https://lk.msu.ru/course)
+
 
