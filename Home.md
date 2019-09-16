@@ -35,4 +35,6 @@ https://web.stanford.edu/~hastie/ElemStatLearn/printings/ESLII_print12.pdf
 
 [Мфк МГУ](https://lk.msu.ru/course)
 
+[MIT 6.042J Mathematics for Computer Science](https://www.youtube.com/playlist?list=PLUl4u3cNGP60UlabZBeeqOuoLuj_KNphQ)
+
 
