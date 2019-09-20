@@ -4,3 +4,5 @@ https://github.com/microsoft/0xDeCA10B
 # conf
 
 Defcon
+
+https://www.gamesec-conf.org/index.php
