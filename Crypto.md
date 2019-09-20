@@ -1,2 +1,6 @@
 https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial
 https://github.com/microsoft/0xDeCA10B
+
+# conf
+
+Defcon
