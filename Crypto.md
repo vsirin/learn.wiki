@@ -6,3 +6,5 @@ https://github.com/microsoft/0xDeCA10B
 Defcon
 
 https://www.gamesec-conf.org/index.php
+
+https://libreplanet.org/wiki/Main_Page
