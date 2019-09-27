@@ -6,3 +6,5 @@ roswell
 
 https://racket-lang.org/  
 https://docs.racket-lang.org/pollen/
+
+http://worrydream.com/EarlyHistoryOfSmalltalk/
