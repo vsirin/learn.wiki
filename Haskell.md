@@ -9,3 +9,5 @@ https://doisinkidney.com/
 https://two-wrongs.com/
 
 https://hackage.haskell.org/
+
+https://blog.ploeh.dk/2017/10/04/from-design-patterns-to-category-theory/
