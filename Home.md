@@ -39,3 +39,5 @@ https://web.stanford.edu/~hastie/ElemStatLearn/printings/ESLII_print12.pdf
 
 
 https://www.psychopen.eu/
+
+https://online.spbu.ru/audiolekcii/
