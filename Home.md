@@ -52,3 +52,5 @@ https://www.worldcat.org/
 
 https://distant.msu.ru/course/index.php?categoryid=70
 https://www.wiley.com/en-ru
+
+https://online.edu.ru/ru/
